@@ -7,7 +7,7 @@ import streamlit as st
 import os
 from dotenv import load_dotenv
 
-os.environ["TOGETHER_API_KEY"] = "6f8984b38c69b50bc30f95ae4dc0dc0f125e34671cc3bfc23aa1719da6352f59"
+os.environ["TOGETHER_API_KEY"] = "Your api key"
 
 
 ### Prompt template
